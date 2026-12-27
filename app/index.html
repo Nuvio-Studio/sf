@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sproutfolio · A private baby journal for iPhone</title>
+<link rel="canonical" href="https://nuvio-studio.github.io/sf/app/">
+<meta name="description" content="Keep a calendar for each child, save photos and clips, and make a PDF yearbook of their little moments. A private baby journal for iPhone.">
+<style>
+:root{--ink:#173e31;--quiet:#415b4d;--line:#b1c4b3;--tint:#e4eddf;--paper:#fffefa;--leaf:#21654b;--gold:#de9449;color-scheme:light dark}
+*{box-sizing:border-box}html{scroll-padding:1rem}body{margin:0;color:var(--ink);background:var(--paper);font:1.08rem/1.6 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+a{color:inherit;text-decoration-thickness:.06em;text-underline-offset:.26em}a:focus-visible{outline:.2rem solid var(--gold);outline-offset:.35rem}h1,h2,.brand,blockquote{font-family:Georgia,serif;font-weight:400;letter-spacing:-.04em;line-height:1.06;margin:0}h1{font-size:clamp(3.35rem,6.5vw,6.5rem);max-width:11ch}h2{font-size:clamp(2.2rem,4vw,4.1rem);max-width:16ch}p{max-width:43ch;color:var(--quiet);margin:1.35rem 0}.wrap{width:min(72rem,89%);margin:auto}
+nav,footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.3rem;padding:1.6rem 0;border-bottom:1px solid var(--line)}.links{display:flex;gap:1.35rem;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:.36em;font-size:1.75rem}.brand svg{width:1em;height:1em;color:var(--leaf)}.links a{font-size:1rem}
+.split{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:clamp(1.75rem,6vw,7rem);padding-block:clamp(2.5rem,6vw,6rem)}.hero{padding-top:clamp(2rem,4vw,4.7rem)}.kicker{display:inline-block;font-size:.95rem;letter-spacing:.05em;font-weight:650;margin-bottom:1.15rem;color:var(--leaf)}.hero p{font-size:clamp(1.1rem,1.8vw,1.3rem);max-width:36ch}
+.cta{border-radius:2rem;display:inline-block;padding:.8rem 1.4rem;background:var(--ink);color:var(--paper);font-weight:600;text-decoration:none;margin-top:.4rem}.cta:hover{opacity:.92}
+main{overflow-x:clip}.visual{display:grid;place-items:center;position:relative;isolation:isolate}.visual:before{content:"";position:absolute;width:88%;aspect-ratio:1;z-index:-1;border-radius:60% 40% 63% 37% / 48% 38% 62% 52%;background:var(--tint);transform:rotate(-14deg)}
+img{display:block;width:min(16.4rem,76%);height:auto;border-radius:2.15rem;box-shadow:0 1.2rem 3rem #09261921,0 0 0 .34rem #17342a;max-width:100%}.story{background:var(--tint)}.story .visual:before{background:var(--paper);transform:rotate(55deg)}blockquote{font-size:clamp(2.45rem,4.2vw,4.4rem);max-width:16ch}figcaption{margin-top:1.35rem;color:var(--quiet)}figure{margin:0}.duo{display:flex;align-items:center;gap:1.2rem;padding-block:2rem;justify-content:center}.duo img{width:46%;max-width:14rem;border-radius:1.6rem;box-shadow:0 .8rem 1.7rem #09261924,0 0 0 .22rem #17342a}.duo img:last-child{margin-top:4.5rem}
+.private{padding-block:3.35rem;border-block:1px solid var(--line)}.private h2{max-width:22ch}.private p{max-width:67ch}footer{font-size:.95rem;border:0;padding-bottom:3rem}
+@media(max-width:48rem){.split{grid-template-columns:1fr}.hero{gap:3rem}.visual{width:min(24rem,98%);margin:auto}.visual img{width:min(14.5rem,72%)}.story .visual{grid-row:2}.wrap{width:88%}nav{gap:1rem}.duo{padding:0}.brand{font-size:1.5rem}.links{gap:1rem}h1{font-size:clamp(3rem,12vw,4.6rem)}}
+@media(prefers-color-scheme:dark){:root{--ink:#f0f7eb;--paper:#10241d;--quiet:#c4d9c8;--line:#476451;--tint:#1e3a2d;--leaf:#a1d5ac}}
+</style>
+</head>
+<body>
+<nav aria-label="Main" class="wrap"><span class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="6" r="5" fill="#df9042"/><path d="M16 27C5 25 2 18 2 9c10 1 14 9 14 18Zm3-4C19 11 27 9 35 9c-1 9-5 13-14 15v10h-3Z" fill="currentColor"/></svg>Sproutfolio</span><div class="links"><a href="../">Support</a><a href="../privacy/">Privacy</a></div></nav>
+<main>
+<section class="wrap split hero"><div><span class="kicker">A baby journal for iPhone</span><h1>Keep the little moments.</h1><p>One sentence, a photo, a few seconds of laughter. Save what you want to remember in a calendar that grows with each child.</p><a class="cta" href="#sample">Explore a sample journal</a></div>
+<div class="visual"><img src="01-Calendar.png" width="1206" height="2622" alt="Robin’s first year in Sproutfolio, with a bear in Month 0 and a rabbit in Month 1"></div></section>
+<section id="sample" class="story"><div class="wrap split"><div class="visual"><img src="02-Memory.png" width="1206" height="2622" alt="A toy rabbit and a short note in Robin’s February journal" loading="lazy"></div>
+<div><figure><blockquote>“You reached for Bunny with both hands today.”</blockquote><figcaption>February 1 · Robin’s sample journal</figcaption></figure><p>Jot it down while it’s fresh, or come back to a draft. Catching up later? Pick a photo and check the original day and age month before you save.</p><p>Keep a separate journal for each sibling. Switch between them to see a baby’s first month or an older child’s latest year.</p></div></div></section>
+<section class="wrap split"><div><h2>A month to share. A year to keep.</h2><p>Choose a cover for a month card and decide whether to include the caption. When you’re ready, turn a year of photos and notes into a PDF yearbook. Video clips appear as stills.</p></div>
+<div class="duo"><img src="03-Yearbook.png" width="1206" height="2622" loading="lazy" alt="Robin’s Classic PDF yearbook cover with a bear illustration"><img src="04-Month-card.png" width="1206" height="2622" loading="lazy" alt="Month card preview with a choice to include the caption"></div></section>
+<section class="wrap private"><h2>Your journal lives on your iPhone.</h2><p>Sproutfolio is free and works without an account. Save a family backup to Files before moving to a new iPhone. Finish any drafts you want to keep first. You choose where to store the file and who can see it.</p><div class="links"><a href="../#transfer">Learn how to back up</a><a href="../privacy/">Read the privacy policy</a></div></section>
+</main>
+<footer class="wrap"><span>© 2026 ShaoFeng Wang</span><span>For iPhone with iOS 17 or later</span><a href="mailto:shaofeng1234567@icloud.com">Email support</a></footer>
+</body></html>
